@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="../Aula19/index.php" method="post">
+        <h1>Cadastro</h1>
+        <h3>Digite seu Nome</h3>
+        <input type="text" name="nome" > 
+        <br><br>
+        <h3>Digite seu Email</h3>
+        <input type="text" name="email" >
+        <h3>Digite sua Senha</h3>
+        <input type="password" name="senha" >
+        <button type="submit">Enviar</button>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Usuário</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Criar Conta</h2>
+        <p>Preencha os dados abaixo para se cadastrar.</p>
+
+        <form action="../Aula19/index.php" method="POST">
+
+            <label>Nome completo:</label>
+            <input type="text" name="nome"
+                   placeholder="Digite seu nome" required>
+
+            <label>E-mail:</label>
+            <input type="email" name="email"
+                   placeholder="Digite seu e-mail" required>
+
+            <label>Senha:</label>
+            <input type="password" name="senha"
+                   placeholder="Digite sua senha"
+                   minlength="8" required>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
